@@ -15,6 +15,7 @@ To investigate this, I developed a discrete-time simulator in Python and conduct
 - Settings - The parameters and software versions used in the simulations.
 
 **Running the simulation**
+
 If you'd like to run the simulation yourself, simply download the .ipynb file and open it in Google Colab or Jupyter Notebook etc.
 
 I've divided the notebook into numbered sections, with comments throughout to help follow. You can also adjust the experimental parameters in Section 1 if you'd like to explore different scenarios yourself.
