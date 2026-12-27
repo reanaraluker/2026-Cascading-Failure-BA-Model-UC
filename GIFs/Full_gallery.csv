@@ -1,0 +1,113 @@
+File,Condition,P,S,Network,Run,Horizon,Display_Mode,Action
+Forced_P0_S0_200steps.gif,Forced seed,0.0,0.0,1,1,200,no_recovery,Created
+Forced_P0_S0_200steps_Recovery.gif,Forced seed,0.0,0.0,1,1,200,recovery,Created
+Forced_P0_S0.1_200steps.gif,Forced seed,0.0,0.1,1,1,200,no_recovery,Created
+Forced_P0_S0.1_200steps_Recovery.gif,Forced seed,0.0,0.1,1,1,200,recovery,Created
+Forced_P0_S0.5_200steps.gif,Forced seed,0.0,0.5,1,1,200,no_recovery,Created
+Forced_P0_S0.5_200steps_Recovery.gif,Forced seed,0.0,0.5,1,1,200,recovery,Created
+Forced_P0_S1_200steps.gif,Forced seed,0.0,1.0,1,1,200,no_recovery,Created
+Forced_P0_S1_200steps_Recovery.gif,Forced seed,0.0,1.0,1,1,200,recovery,Created
+Forced_P0.0001_S0_200steps.gif,Forced seed,0.0001,0.0,1,1,200,no_recovery,Created
+Forced_P0.0001_S0_200steps_Recovery.gif,Forced seed,0.0001,0.0,1,1,200,recovery,Created
+Forced_P0.0001_S0.1_200steps.gif,Forced seed,0.0001,0.1,1,1,200,no_recovery,Created
+Forced_P0.0001_S0.1_200steps_Recovery.gif,Forced seed,0.0001,0.1,1,1,200,recovery,Created
+Forced_P0.0001_S0.5_200steps.gif,Forced seed,0.0001,0.5,1,1,200,no_recovery,Created
+Forced_P0.0001_S0.5_200steps_Recovery.gif,Forced seed,0.0001,0.5,1,1,200,recovery,Created
+Forced_P0.0001_S1_200steps.gif,Forced seed,0.0001,1.0,1,1,200,no_recovery,Created
+Forced_P0.0001_S1_200steps_Recovery.gif,Forced seed,0.0001,1.0,1,1,200,recovery,Created
+Forced_P0.001_S0_200steps.gif,Forced seed,0.001,0.0,1,1,200,no_recovery,Created
+Forced_P0.001_S0_200steps_Recovery.gif,Forced seed,0.001,0.0,1,1,200,recovery,Created
+Forced_P0.001_S0.1_200steps.gif,Forced seed,0.001,0.1,1,1,200,no_recovery,Created
+Forced_P0.001_S0.1_200steps_Recovery.gif,Forced seed,0.001,0.1,1,1,200,recovery,Created
+Forced_P0.001_S0.5_200steps.gif,Forced seed,0.001,0.5,1,1,200,no_recovery,Created
+Forced_P0.001_S0.5_200steps_Recovery.gif,Forced seed,0.001,0.5,1,1,200,recovery,Created
+Forced_P0.001_S1_200steps.gif,Forced seed,0.001,1.0,1,1,200,no_recovery,Created
+Forced_P0.001_S1_200steps_Recovery.gif,Forced seed,0.001,1.0,1,1,200,recovery,Created
+Forced_P0.005_S0_200steps.gif,Forced seed,0.005,0.0,1,1,200,no_recovery,Created
+Forced_P0.005_S0_200steps_Recovery.gif,Forced seed,0.005,0.0,1,1,200,recovery,Created
+Forced_P0.005_S0.1_200steps.gif,Forced seed,0.005,0.1,1,1,200,no_recovery,Created
+Forced_P0.005_S0.1_200steps_Recovery.gif,Forced seed,0.005,0.1,1,1,200,recovery,Created
+Forced_P0.005_S0.5_200steps.gif,Forced seed,0.005,0.5,1,1,200,no_recovery,Created
+Forced_P0.005_S0.5_200steps_Recovery.gif,Forced seed,0.005,0.5,1,1,200,recovery,Created
+Forced_P0.005_S1_200steps.gif,Forced seed,0.005,1.0,1,1,200,no_recovery,Created
+Forced_P0.005_S1_200steps_Recovery.gif,Forced seed,0.005,1.0,1,1,200,recovery,Created
+Forced_P0.02_S0_200steps.gif,Forced seed,0.02,0.0,1,1,200,no_recovery,Created
+Forced_P0.02_S0_200steps_Recovery.gif,Forced seed,0.02,0.0,1,1,200,recovery,Created
+Forced_P0.02_S0.1_200steps.gif,Forced seed,0.02,0.1,1,1,200,no_recovery,Created
+Forced_P0.02_S0.1_200steps_Recovery.gif,Forced seed,0.02,0.1,1,1,200,recovery,Created
+Forced_P0.02_S0.5_200steps.gif,Forced seed,0.02,0.5,1,1,200,no_recovery,Created
+Forced_P0.02_S0.5_200steps_Recovery.gif,Forced seed,0.02,0.5,1,1,200,recovery,Created
+Forced_P0.02_S1_200steps.gif,Forced seed,0.02,1.0,1,1,200,no_recovery,Created
+Forced_P0.02_S1_200steps_Recovery.gif,Forced seed,0.02,1.0,1,1,200,recovery,Created
+Forced_P0.08_S0_200steps.gif,Forced seed,0.08,0.0,1,1,200,no_recovery,Created
+Forced_P0.08_S0_200steps_Recovery.gif,Forced seed,0.08,0.0,1,1,200,recovery,Created
+Forced_P0.08_S0.1_200steps.gif,Forced seed,0.08,0.1,1,1,200,no_recovery,Created
+Forced_P0.08_S0.1_200steps_Recovery.gif,Forced seed,0.08,0.1,1,1,200,recovery,Created
+Forced_P0.08_S0.5_200steps.gif,Forced seed,0.08,0.5,1,1,200,no_recovery,Created
+Forced_P0.08_S0.5_200steps_Recovery.gif,Forced seed,0.08,0.5,1,1,200,recovery,Created
+Forced_P0.08_S1_200steps.gif,Forced seed,0.08,1.0,1,1,200,no_recovery,Created
+Forced_P0.08_S1_200steps_Recovery.gif,Forced seed,0.08,1.0,1,1,200,recovery,Created
+Forced_P0.16_S0_200steps.gif,Forced seed,0.16,0.0,1,1,200,no_recovery,Created
+Forced_P0.16_S0_200steps_Recovery.gif,Forced seed,0.16,0.0,1,1,200,recovery,Created
+Forced_P0.16_S0.1_200steps.gif,Forced seed,0.16,0.1,1,1,200,no_recovery,Created
+Forced_P0.16_S0.1_200steps_Recovery.gif,Forced seed,0.16,0.1,1,1,200,recovery,Created
+Forced_P0.16_S0.5_200steps.gif,Forced seed,0.16,0.5,1,1,200,no_recovery,Created
+Forced_P0.16_S0.5_200steps_Recovery.gif,Forced seed,0.16,0.5,1,1,200,recovery,Created
+Forced_P0.16_S1_200steps.gif,Forced seed,0.16,1.0,1,1,200,no_recovery,Created
+Forced_P0.16_S1_200steps_Recovery.gif,Forced seed,0.16,1.0,1,1,200,recovery,Created
+Natural_P0_S0_200steps.gif,Natural,0.0,0.0,1,1,200,no_recovery,Created
+Natural_P0_S0_200steps_Recovery.gif,Natural,0.0,0.0,1,1,200,recovery,Created
+Natural_P0_S0.1_200steps.gif,Natural,0.0,0.1,1,1,200,no_recovery,Created
+Natural_P0_S0.1_200steps_Recovery.gif,Natural,0.0,0.1,1,1,200,recovery,Created
+Natural_P0_S0.5_200steps.gif,Natural,0.0,0.5,1,1,200,no_recovery,Created
+Natural_P0_S0.5_200steps_Recovery.gif,Natural,0.0,0.5,1,1,200,recovery,Created
+Natural_P0_S1_200steps.gif,Natural,0.0,1.0,1,1,200,no_recovery,Created
+Natural_P0_S1_200steps_Recovery.gif,Natural,0.0,1.0,1,1,200,recovery,Created
+Natural_P0.0001_S0_200steps.gif,Natural,0.0001,0.0,1,1,200,no_recovery,Created
+Natural_P0.0001_S0_200steps_Recovery.gif,Natural,0.0001,0.0,1,1,200,recovery,Created
+Natural_P0.0001_S0.1_200steps.gif,Natural,0.0001,0.1,1,1,200,no_recovery,Created
+Natural_P0.0001_S0.1_200steps_Recovery.gif,Natural,0.0001,0.1,1,1,200,recovery,Created
+Natural_P0.0001_S0.5_200steps.gif,Natural,0.0001,0.5,1,1,200,no_recovery,Created
+Natural_P0.0001_S0.5_200steps_Recovery.gif,Natural,0.0001,0.5,1,1,200,recovery,Created
+Natural_P0.0001_S1_200steps.gif,Natural,0.0001,1.0,1,1,200,no_recovery,Created
+Natural_P0.0001_S1_200steps_Recovery.gif,Natural,0.0001,1.0,1,1,200,recovery,Created
+Natural_P0.001_S0_200steps.gif,Natural,0.001,0.0,1,1,200,no_recovery,Created
+Natural_P0.001_S0_200steps_Recovery.gif,Natural,0.001,0.0,1,1,200,recovery,Created
+Natural_P0.001_S0.1_200steps.gif,Natural,0.001,0.1,1,1,200,no_recovery,Created
+Natural_P0.001_S0.1_200steps_Recovery.gif,Natural,0.001,0.1,1,1,200,recovery,Created
+Natural_P0.001_S0.5_200steps.gif,Natural,0.001,0.5,1,1,200,no_recovery,Created
+Natural_P0.001_S0.5_200steps_Recovery.gif,Natural,0.001,0.5,1,1,200,recovery,Created
+Natural_P0.001_S1_200steps.gif,Natural,0.001,1.0,1,1,200,no_recovery,Created
+Natural_P0.001_S1_200steps_Recovery.gif,Natural,0.001,1.0,1,1,200,recovery,Created
+Natural_P0.005_S0_200steps.gif,Natural,0.005,0.0,1,1,200,no_recovery,Created
+Natural_P0.005_S0_200steps_Recovery.gif,Natural,0.005,0.0,1,1,200,recovery,Created
+Natural_P0.005_S0.1_200steps.gif,Natural,0.005,0.1,1,1,200,no_recovery,Created
+Natural_P0.005_S0.1_200steps_Recovery.gif,Natural,0.005,0.1,1,1,200,recovery,Created
+Natural_P0.005_S0.5_200steps.gif,Natural,0.005,0.5,1,1,200,no_recovery,Created
+Natural_P0.005_S0.5_200steps_Recovery.gif,Natural,0.005,0.5,1,1,200,recovery,Created
+Natural_P0.005_S1_200steps.gif,Natural,0.005,1.0,1,1,200,no_recovery,Created
+Natural_P0.005_S1_200steps_Recovery.gif,Natural,0.005,1.0,1,1,200,recovery,Created
+Natural_P0.02_S0_200steps.gif,Natural,0.02,0.0,1,1,200,no_recovery,Created
+Natural_P0.02_S0_200steps_Recovery.gif,Natural,0.02,0.0,1,1,200,recovery,Created
+Natural_P0.02_S0.1_200steps.gif,Natural,0.02,0.1,1,1,200,no_recovery,Created
+Natural_P0.02_S0.1_200steps_Recovery.gif,Natural,0.02,0.1,1,1,200,recovery,Created
+Natural_P0.02_S0.5_200steps.gif,Natural,0.02,0.5,1,1,200,no_recovery,Created
+Natural_P0.02_S0.5_200steps_Recovery.gif,Natural,0.02,0.5,1,1,200,recovery,Created
+Natural_P0.02_S1_200steps.gif,Natural,0.02,1.0,1,1,200,no_recovery,Created
+Natural_P0.02_S1_200steps_Recovery.gif,Natural,0.02,1.0,1,1,200,recovery,Created
+Natural_P0.08_S0_200steps.gif,Natural,0.08,0.0,1,1,200,no_recovery,Created
+Natural_P0.08_S0_200steps_Recovery.gif,Natural,0.08,0.0,1,1,200,recovery,Created
+Natural_P0.08_S0.1_200steps.gif,Natural,0.08,0.1,1,1,200,no_recovery,Created
+Natural_P0.08_S0.1_200steps_Recovery.gif,Natural,0.08,0.1,1,1,200,recovery,Created
+Natural_P0.08_S0.5_200steps.gif,Natural,0.08,0.5,1,1,200,no_recovery,Created
+Natural_P0.08_S0.5_200steps_Recovery.gif,Natural,0.08,0.5,1,1,200,recovery,Created
+Natural_P0.08_S1_200steps.gif,Natural,0.08,1.0,1,1,200,no_recovery,Created
+Natural_P0.08_S1_200steps_Recovery.gif,Natural,0.08,1.0,1,1,200,recovery,Created
+Natural_P0.16_S0_200steps.gif,Natural,0.16,0.0,1,1,200,no_recovery,Created
+Natural_P0.16_S0_200steps_Recovery.gif,Natural,0.16,0.0,1,1,200,recovery,Created
+Natural_P0.16_S0.1_200steps.gif,Natural,0.16,0.1,1,1,200,no_recovery,Created
+Natural_P0.16_S0.1_200steps_Recovery.gif,Natural,0.16,0.1,1,1,200,recovery,Created
+Natural_P0.16_S0.5_200steps.gif,Natural,0.16,0.5,1,1,200,no_recovery,Created
+Natural_P0.16_S0.5_200steps_Recovery.gif,Natural,0.16,0.5,1,1,200,recovery,Created
+Natural_P0.16_S1_200steps.gif,Natural,0.16,1.0,1,1,200,no_recovery,Created
+Natural_P0.16_S1_200steps_Recovery.gif,Natural,0.16,1.0,1,1,200,recovery,Created

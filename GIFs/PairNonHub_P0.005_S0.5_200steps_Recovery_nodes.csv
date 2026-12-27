@@ -1,0 +1,201 @@
+Node,Failure_Step,Recovery_Step,Failure_Mechanism,Degree,Is_Top_Hub,Possible_Sources
+0,2,52,Neighbour-caused failure,65,True,"[5, 8]"
+1,3,53,Neighbour-caused failure,25,False,"[0, 6, 7, 21, 52]"
+2,3,53,Neighbour-caused failure,13,False,"[0, 9, 18, 189]"
+3,2,52,Neighbour-caused failure,36,True,"[8, 37]"
+4,3,53,Neighbour-caused failure,25,False,"[0, 6, 7, 9, 11, 13, 15, 35, 59, 117]"
+5,1,51,Neighbour-caused failure,24,False,[198]
+6,2,52,Neighbour-caused failure,47,True,"[5, 8, 115]"
+7,2,52,Neighbour-caused failure,47,True,"[5, 8, 37, 45, 84]"
+8,1,51,Neighbour-caused failure,31,False,[198]
+9,2,52,Neighbour-caused failure,30,False,"[5, 33, 37, 45]"
+10,2,52,Neighbour-caused failure,9,False,[8]
+11,2,52,Neighbour-caused failure,32,False,[33]
+12,3,53,Neighbour-caused failure,16,False,"[9, 11, 82, 130]"
+13,2,52,Neighbour-caused failure,14,False,"[5, 8]"
+14,2,52,Neighbour-caused failure,32,False,[5]
+15,2,52,Neighbour-caused failure,13,False,[5]
+16,3,53,Neighbour-caused failure,16,False,"[0, 3, 6, 11, 27]"
+17,3,53,Neighbour-caused failure,12,False,"[0, 7, 14, 18, 60]"
+18,2,52,Neighbour-caused failure,36,True,[33]
+19,2,52,Neighbour-caused failure,18,False,"[5, 8]"
+20,2,52,Neighbour-caused failure,8,False,[8]
+21,2,52,Neighbour-caused failure,18,False,[8]
+22,2,52,Neighbour-caused failure,20,False,"[5, 8, 37]"
+23,4,54,Neighbour-caused failure,13,False,"[4, 16, 28, 40, 51, 55, 83, 101]"
+24,3,53,Neighbour-caused failure,10,False,"[9, 11, 18, 21]"
+25,3,53,Neighbour-caused failure,15,False,"[0, 6, 18, 22, 35, 52, 65]"
+26,4,54,Neighbour-caused failure,13,False,"[4, 12, 34, 76, 83, 90, 109, 119]"
+27,2,52,Neighbour-caused failure,21,False,"[5, 8, 33]"
+28,3,53,Neighbour-caused failure,12,False,"[0, 7, 18, 27, 92]"
+29,3,53,Neighbour-caused failure,10,False,"[3, 6, 13, 21, 22]"
+30,3,53,Neighbour-caused failure,11,False,"[7, 13, 15, 74]"
+31,3,53,Neighbour-caused failure,10,False,"[3, 7, 19, 70]"
+32,3,53,Neighbour-caused failure,25,False,"[6, 7, 11, 18, 64, 71, 95]"
+33,1,51,Independent failure,10,False,[]
+34,3,53,Neighbour-caused failure,17,False,"[3, 7, 13, 35, 117, 133]"
+35,2,52,Both mechanisms,14,False,"[84, 115]"
+36,3,53,Neighbour-caused failure,8,False,"[3, 14, 22]"
+37,1,51,Neighbour-caused failure,17,False,[198]
+38,3,53,Neighbour-caused failure,12,False,"[0, 3, 14, 70, 82, 127]"
+39,3,53,Neighbour-caused failure,16,False,"[3, 6, 92]"
+40,3,53,Neighbour-caused failure,15,False,"[18, 21, 22]"
+41,3,53,Neighbour-caused failure,19,False,"[3, 14, 22, 60, 65]"
+42,3,53,Neighbour-caused failure,7,False,"[0, 9, 18, 27]"
+43,3,53,Neighbour-caused failure,10,False,"[13, 19, 21, 189]"
+44,3,53,Neighbour-caused failure,8,False,"[3, 14, 52, 72]"
+45,1,51,Neighbour-caused failure,12,False,[198]
+46,4,54,Neighbour-caused failure,10,False,"[41, 47, 86, 91, 97]"
+47,3,53,Neighbour-caused failure,12,False,"[0, 10, 70, 127, 133]"
+48,3,53,Neighbour-caused failure,8,False,"[0, 6, 14, 19, 72]"
+49,3,53,Neighbour-caused failure,16,False,"[14, 18, 95, 111]"
+50,4,54,Neighbour-caused failure,13,False,"[25, 34, 88, 134, 137, 143]"
+51,3,53,Neighbour-caused failure,10,False,"[7, 11, 21]"
+52,2,52,Neighbour-caused failure,7,False,[8]
+53,3,53,Neighbour-caused failure,17,False,"[0, 19, 74, 175]"
+54,3,53,Neighbour-caused failure,9,False,"[0, 3, 15]"
+55,3,53,Neighbour-caused failure,12,False,"[9, 18]"
+56,3,53,Neighbour-caused failure,8,False,[14]
+57,4,54,Neighbour-caused failure,5,False,"[34, 41]"
+58,3,53,Neighbour-caused failure,6,False,"[0, 6, 7, 15]"
+59,2,52,Neighbour-caused failure,6,False,[37]
+60,2,52,Neighbour-caused failure,7,False,[8]
+61,3,53,Neighbour-caused failure,11,False,"[9, 11, 122]"
+62,2,52,Neighbour-caused failure,9,False,[8]
+63,4,54,Neighbour-caused failure,13,False,"[2, 16, 41, 42, 75, 77, 129, 140]"
+64,2,52,Neighbour-caused failure,11,False,"[37, 84]"
+65,2,52,Neighbour-caused failure,10,False,[8]
+66,3,53,Neighbour-caused failure,8,False,[11]
+67,3,53,Neighbour-caused failure,10,False,"[3, 11, 62, 65]"
+68,3,53,Neighbour-caused failure,8,False,"[3, 6, 7, 21, 22, 120]"
+69,3,53,Neighbour-caused failure,11,False,"[3, 7, 10, 11, 79, 122]"
+70,2,52,Neighbour-caused failure,7,False,[8]
+71,2,52,Neighbour-caused failure,11,False,"[8, 37]"
+72,2,52,Neighbour-caused failure,7,False,[5]
+73,3,53,Neighbour-caused failure,9,False,"[0, 18, 22]"
+74,2,52,Neighbour-caused failure,6,False,[8]
+75,3,53,Neighbour-caused failure,5,False,"[7, 14, 65]"
+76,3,53,Neighbour-caused failure,8,False,"[0, 14, 27, 175]"
+77,3,53,Neighbour-caused failure,14,False,"[0, 11, 19, 175]"
+78,4,54,Neighbour-caused failure,7,False,"[28, 32, 40, 195]"
+79,2,52,Neighbour-caused failure,7,False,[5]
+80,3,53,Neighbour-caused failure,7,False,[0]
+81,3,53,Neighbour-caused failure,7,False,"[0, 10, 177]"
+82,2,52,Neighbour-caused failure,7,False,"[5, 33]"
+83,3,53,Neighbour-caused failure,10,False,"[6, 14, 149]"
+84,1,51,Neighbour-caused failure,10,False,[198]
+85,4,54,Neighbour-caused failure,8,False,"[4, 67, 69]"
+86,3,53,Neighbour-caused failure,13,False,"[7, 127]"
+87,3,53,Neighbour-caused failure,6,False,"[7, 9]"
+88,3,53,Neighbour-caused failure,7,False,"[0, 7]"
+89,4,54,Neighbour-caused failure,8,False,"[16, 36, 47, 110]"
+90,3,53,Neighbour-caused failure,9,False,[177]
+91,3,53,Neighbour-caused failure,5,False,[22]
+92,2,52,Neighbour-caused failure,8,False,[115]
+93,3,53,Neighbour-caused failure,7,False,"[6, 71]"
+94,3,53,Neighbour-caused failure,6,False,"[6, 111]"
+95,2,52,Neighbour-caused failure,8,False,[45]
+96,3,53,Neighbour-caused failure,7,False,"[0, 6, 7, 95]"
+97,3,53,Neighbour-caused failure,5,False,"[6, 14]"
+98,3,53,Neighbour-caused failure,6,False,"[11, 18, 35]"
+99,3,53,Neighbour-caused failure,12,False,"[0, 82]"
+100,3,53,Neighbour-caused failure,6,False,"[3, 64]"
+101,3,53,Neighbour-caused failure,7,False,"[0, 7, 21]"
+102,3,53,Neighbour-caused failure,7,False,"[10, 21, 62]"
+103,3,53,Neighbour-caused failure,7,False,"[0, 6, 11]"
+104,4,54,Neighbour-caused failure,6,False,"[28, 67, 152]"
+105,3,53,Neighbour-caused failure,8,False,[13]
+106,3,53,Neighbour-caused failure,6,False,"[13, 19, 27]"
+107,4,54,Neighbour-caused failure,5,False,"[69, 93]"
+108,3,53,Neighbour-caused failure,9,False,"[0, 15, 27]"
+109,3,53,Neighbour-caused failure,8,False,[7]
+110,3,53,Neighbour-caused failure,8,False,[6]
+111,2,52,Neighbour-caused failure,7,False,[84]
+112,4,54,Neighbour-caused failure,6,False,"[36, 39, 101]"
+113,3,53,Neighbour-caused failure,5,False,"[3, 11, 27]"
+114,3,53,Neighbour-caused failure,6,False,"[7, 9, 35, 62]"
+115,1,51,Independent failure,6,False,[]
+116,3,53,Neighbour-caused failure,8,False,"[19, 122]"
+117,2,52,Neighbour-caused failure,6,False,[37]
+118,4,54,Neighbour-caused failure,7,False,"[41, 110, 171, 197]"
+119,3,53,Neighbour-caused failure,6,False,"[7, 19, 35]"
+120,2,52,Neighbour-caused failure,6,False,[45]
+121,4,54,Neighbour-caused failure,7,False,"[41, 139, 145]"
+122,2,52,Neighbour-caused failure,7,False,[199]
+123,3,53,Neighbour-caused failure,6,False,"[6, 18, 70]"
+124,4,54,Neighbour-caused failure,6,False,"[12, 29, 67, 148]"
+125,4,54,Neighbour-caused failure,5,False,"[16, 32, 88, 105, 108]"
+126,3,53,Neighbour-caused failure,7,False,"[0, 9, 11, 20]"
+127,2,52,Neighbour-caused failure,6,False,[5]
+128,3,53,Neighbour-caused failure,6,False,"[0, 9]"
+129,3,53,Neighbour-caused failure,6,False,"[0, 82]"
+130,2,52,Neighbour-caused failure,5,False,"[8, 84]"
+131,5,55,Neighbour-caused failure,5,False,"[85, 89]"
+132,3,53,Neighbour-caused failure,5,False,"[3, 9, 11, 27]"
+133,2,52,Neighbour-caused failure,5,False,[37]
+134,3,53,Neighbour-caused failure,5,False,"[21, 22, 35]"
+135,4,54,Neighbour-caused failure,7,False,"[25, 67, 99, 180, 182]"
+136,3,53,Neighbour-caused failure,5,False,"[0, 7, 19]"
+137,3,53,Neighbour-caused failure,7,False,"[21, 27]"
+138,3,53,Neighbour-caused failure,6,False,"[0, 14, 72]"
+139,3,53,Neighbour-caused failure,7,False,"[6, 120]"
+140,3,53,Neighbour-caused failure,5,False,"[7, 18]"
+141,4,54,Neighbour-caused failure,6,False,"[31, 158]"
+142,3,53,Neighbour-caused failure,6,False,[149]
+143,3,53,Neighbour-caused failure,6,False,[18]
+144,4,54,Neighbour-caused failure,6,False,"[4, 30, 39, 99]"
+145,3,53,Neighbour-caused failure,5,False,"[6, 9, 111]"
+146,3,53,Neighbour-caused failure,5,False,[0]
+147,4,54,Neighbour-caused failure,5,False,"[39, 83, 96, 126]"
+148,3,53,Neighbour-caused failure,6,False,"[0, 19, 64]"
+149,2,52,Neighbour-caused failure,7,False,[5]
+150,4,54,Neighbour-caused failure,8,False,"[1, 55, 109, 197]"
+151,3,53,Neighbour-caused failure,6,False,[7]
+152,3,53,Neighbour-caused failure,7,False,"[0, 7, 11, 14, 177]"
+153,4,54,Neighbour-caused failure,6,False,"[56, 90, 108, 138, 184]"
+154,3,53,Neighbour-caused failure,5,False,"[6, 20, 22]"
+155,4,54,Neighbour-caused failure,6,False,"[76, 190]"
+156,3,53,Neighbour-caused failure,8,False,"[0, 6, 189]"
+157,5,55,Neighbour-caused failure,6,False,[63]
+158,3,53,Neighbour-caused failure,7,False,"[18, 92]"
+159,3,53,Neighbour-caused failure,6,False,"[18, 71]"
+160,4,54,Neighbour-caused failure,6,False,[47]
+161,4,54,Neighbour-caused failure,5,False,"[40, 44, 116]"
+162,3,53,Neighbour-caused failure,5,False,[18]
+163,4,54,Neighbour-caused failure,5,False,"[55, 77, 119]"
+164,4,54,Neighbour-caused failure,6,False,"[25, 90, 137, 156]"
+165,4,54,Neighbour-caused failure,5,False,"[34, 109, 126, 156]"
+166,4,54,Neighbour-caused failure,5,False,"[32, 38, 49, 73]"
+167,4,54,Neighbour-caused failure,5,False,"[32, 47, 109]"
+168,3,53,Neighbour-caused failure,5,False,"[9, 149]"
+169,4,54,Neighbour-caused failure,6,False,"[24, 34, 54]"
+170,3,53,Neighbour-caused failure,5,False,"[3, 18, 20]"
+171,3,53,Neighbour-caused failure,5,False,"[18, 27]"
+172,4,54,Neighbour-caused failure,6,False,"[43, 86, 103, 108, 183]"
+173,3,53,Neighbour-caused failure,5,False,"[27, 35]"
+174,4,54,Neighbour-caused failure,5,False,"[99, 116, 152, 158]"
+175,2,52,Neighbour-caused failure,6,False,"[5, 199]"
+176,20,70,Independent failure,5,False,[]
+177,2,52,Neighbour-caused failure,6,False,[37]
+178,4,54,Neighbour-caused failure,5,False,"[31, 53, 77]"
+179,3,53,Neighbour-caused failure,5,False,"[59, 122]"
+180,3,53,Neighbour-caused failure,5,False,"[0, 9, 35]"
+181,4,54,Neighbour-caused failure,5,False,"[1, 51, 55, 73]"
+182,3,53,Neighbour-caused failure,5,False,"[6, 95]"
+183,3,53,Neighbour-caused failure,5,False,[14]
+184,3,53,Neighbour-caused failure,6,False,"[0, 3, 6]"
+185,3,53,Neighbour-caused failure,5,False,"[6, 11, 35]"
+186,4,54,Neighbour-caused failure,5,False,"[4, 77, 159]"
+187,4,54,Neighbour-caused failure,5,False,"[25, 49, 99]"
+188,4,54,Neighbour-caused failure,5,False,"[43, 51, 148]"
+189,2,52,Neighbour-caused failure,6,False,[199]
+190,3,53,Neighbour-caused failure,5,False,"[14, 22]"
+191,4,54,Neighbour-caused failure,5,False,"[39, 86]"
+192,3,53,Neighbour-caused failure,5,False,"[7, 14]"
+193,4,54,Neighbour-caused failure,5,False,"[55, 61, 96, 105]"
+194,3,53,Neighbour-caused failure,5,False,"[6, 15, 27]"
+195,3,53,Neighbour-caused failure,5,False,"[0, 65]"
+196,3,53,Neighbour-caused failure,5,False,"[0, 149]"
+197,3,53,Neighbour-caused failure,5,False,[3]
+198,0,50,Forced seed,6,False,[]
+199,1,51,Neighbour-caused failure,5,False,[198]

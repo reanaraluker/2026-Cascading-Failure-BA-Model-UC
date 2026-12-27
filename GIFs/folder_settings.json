@@ -1,0 +1,20 @@
+{
+ "colours": {
+  "Operational": "#829BE6",
+  "Failed": "#C1847A",
+  "Independent failure": "#DD6A7B",
+  "Neighbour-caused failure": "#8168D4",
+  "Both mechanisms": "#493876",
+  "Forced seed": "#E0A12E",
+  "Recovered": "#279F90"
+ },
+ "lines": {
+  "Total operational": "#267CB9",
+  "Recovered nodes": "#F07816"
+ },
+ "dpi": 95,
+ "recovery_view": "simple",
+ "event_ms": 320,
+ "all_steps_ms": 110,
+ "hub_labels": true
+}

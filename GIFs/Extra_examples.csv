@@ -1,0 +1,7 @@
+Category,File,Network,Run,Start,P,S,Mode,Horizon,Total_failed_without_recovery_at_horizon,Action
+FewFailures,FewFailures_P0.0001_S0.1_200steps.gif,285,57,Natural,0.0001,0.1,no_recovery,200,20,Created
+FewFailures,FewFailures_P0.0001_S0.1_200steps_Recovery.gif,285,57,Natural,0.0001,0.1,recovery,200,20,Created
+PartialFailure,PartialFailure_P0.0001_S0.1_200steps.gif,366,1,Natural,0.0001,0.1,no_recovery,200,75,Created
+PartialFailure,PartialFailure_P0.0001_S0.1_200steps_Recovery.gif,366,1,Natural,0.0001,0.1,recovery,200,75,Created
+MajorDropout,MajorDropout_P0.0001_S0.1_200steps.gif,89,96,Natural,0.0001,0.1,no_recovery,200,105,Created
+MajorDropout,MajorDropout_P0.0001_S0.1_200steps_Recovery.gif,89,96,Natural,0.0001,0.1,recovery,200,105,Created
