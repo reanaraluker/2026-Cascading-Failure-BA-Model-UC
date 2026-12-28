@@ -1,0 +1,39 @@
+{
+ "N_NODES": 200,
+ "BA_M": 5,
+ "N_GRAPHS": 400,
+ "RUNS_PER_GRAPH": 100,
+ "MASTER_SEED": 20260907,
+ "MODEL_VERSION": "V2_20261025",
+ "P_VALUES": [
+  0,
+  0.0001,
+  0.001,
+  0.005,
+  0.02,
+  0.08,
+  0.16
+ ],
+ "S_VALUES": [
+  0,
+  0.1,
+  0.5,
+  1.0
+ ],
+ "HORIZONS": [
+  100,
+  200,
+  300,
+  1000
+ ],
+ "HUBS": 5,
+ "RECOVERY_DELAY": 50,
+ "DROPOUT": 100,
+ "HUB_STEP_HORIZON": 200,
+ "SETTINGS_ID": "9a313123be",
+ "Python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "NumPy": "2.1.3",
+ "NetworkX": "3.7",
+ "Numba": "0.61.2",
+ "pandas": "2.2.3"
+}
